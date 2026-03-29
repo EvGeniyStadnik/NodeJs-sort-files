@@ -10,6 +10,6 @@
   "license": "ISC",
   "dependencies": {
     "commander": "^2.20.0",
-    "del": "^4.1.1"
+    "del": "^8.0.1"
   }
 }
